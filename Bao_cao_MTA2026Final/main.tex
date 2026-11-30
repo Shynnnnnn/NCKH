@@ -1,0 +1,50 @@
+% Bien dich bang pdfLaTeX trong thu muc nay. Neu da them \cite, chay BibTeX.
+% Thu tu: pdflatex main, bibtex main, pdflatex main, pdflatex main.
+\newcommand{\CLASSINPUTinnersidemargin}{3.0cm}
+\newcommand{\CLASSINPUToutersidemargin}{3.0cm}
+\newcommand{\CLASSINPUTtoptextmargin}{3.5cm}
+\newcommand{\CLASSINPUTbottomtextmargin}{3.5cm}
+\documentclass[12pt,A4paper,onecolumn,twoside,journal]{IEEEtran}
+
+\input{dinh_dang_mta}
+\graphicspath{{hinh/}}
+
+\title{\LARGE Combining Visual Prompting with DeYO for Test-Time Adaptation}
+% Dien ten tac gia va don vi sau khi nhom xac nhan.
+\author{Author names\thanks{Affiliation}}
+
+\begin{document}
+\maketitle
+% Tiêu đề
+\begin{abstract}
+% Khoa: Viet sau khi chot ket qua.
+State the research problem, the proposed method, and the main findings.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Test-time adaptation, visual prompting, DeYO, spurious correlations.
+\end{IEEEkeywords}
+
+\input{cac_phan/01_introduction}
+\input{cac_phan/02_background}
+\input{cac_phan/03_related_work}
+\input{cac_phan/04_proposed_method}
+\input{cac_phan/05_experimental_settings}
+\input{cac_phan/06_results_and_discussion}
+\input{cac_phan/07_conclusions}
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+% Mau MTA2020Final them tieu de va tom tat tieng Viet sau tai lieu tham khao.
+% Mo cac dong duoi va bat goi vietnam trong dinh_dang_mta.tex khi co ban dich.
+% \clearpage
+% \begin{center}
+% {\Large Kết hợp Visual Prompting với DeYO trong thích nghi mô hình tại thời điểm kiểm thử}
+% \end{center}
+% \renewcommand{\abstractname}{Tóm tắt}
+% \begin{abstract}
+% Nội dung tóm tắt tiếng Việt.
+% \end{abstract}
+
+\end{document}
